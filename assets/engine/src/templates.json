@@ -1,0 +1,10 @@
+[
+  ["Timeline zoom — {n} seconds visible","时间线缩放 · 可见 {n} 秒"],
+  ["Timeline zoom — {n} second visible","时间线缩放 · 可见 {n} 秒"],
+  ["Timeline zoom — {n} minutes visible","时间线缩放 · 可见 {n} 分钟"],
+  ["Timeline zoom — {n} minute visible","时间线缩放 · 可见 {n} 分钟"],
+  ["Timeline zoom — {n} hours visible","时间线缩放 · 可见 {n} 小时"],
+  ["Timeline zoom — {n} hour visible","时间线缩放 · 可见 {n} 小时"],
+  ["Sound from {n} app","录制 {n} 个应用的声音"],
+  ["Sound from {n} apps","录制 {n} 个应用的声音"]
+]

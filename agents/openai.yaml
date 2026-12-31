@@ -1,0 +1,4 @@
+interface:
+  display_name: "陈少 · Screen Studio 自动汉化"
+  short_description: "在 Mac 上汉化 Screen Studio 并管理应用专用 Clash 代理"
+  default_prompt: "请用 $chenshao-screen-studio-chinese-localization 检查并汉化本机 Screen Studio，核对音视频设备权限声明、录制栏四类菜单、原生菜单、导出和关闭确认，保留导出英文标题。仅在获准后实录，复核权限与签名。"
